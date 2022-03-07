@@ -1,3 +1,3 @@
-#Greetings and Salutations!
+# Greetings and Salutations!
 
-#Welcome to SWE 573 Wiki!
+# Welcome to SWE 573 Wiki!
