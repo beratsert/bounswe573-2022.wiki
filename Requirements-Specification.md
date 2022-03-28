@@ -28,6 +28,7 @@ Basically, learning space platform provides a free learning environment for the 
 * 2.2.11 Users shall be notified about the activities about learning spaces.
 * 2.2.12 Users shall be able to create learning spaces.
 * 2.2.13 Users shall be able to share invitation link to others.
+* 2.2.14 Users shall be able to add profile picture.
 
 
 ## 2.3 Learning Space
