@@ -10,20 +10,43 @@ Basically, learning space platform provides a free learning environment for the 
 * 2.1.2 Users shall provide a secure password which is longer than 8 characters and includes one uppercase or one special character.
 * 2.1.3 Users should confirm their e-mail addresses.
 * 2.1.4 Users shall have unique username.
-* 2.1.5 
+ 
 
 ## 2.2 User
 
 * 2.2.1 Users shall be able to login in with their e-mails and passwords.
-* 2.2.2 Users shall reset their passwords if they forget password or enter wrong passwords for three times.
-* 2.2.3 Users shall have and edit their own profile pages.
-* 2.2.3 Users shall write brief introduction about themselves. 
+* 2.2.2 Users shall be able to reset their passwords if they forget password or enter wrong passwords for three times.
+* 2.2.3 Users shall be able to have and edit their own profile pages.
+* 2.2.3 Users shall be able to write brief introduction about themselves. 
 * 2.2.4 Users shall earn badges due to their activity.
+* 2.2.5 Users shall be able to search learning spaces with keywords.
+* 2.2.6 Users shall view the recent activity of other users in profile pages.
+* 2.2.7 Users shall be able to ignore the activities of the specific user.
+* 2.2.8 Users shall be able to reward other users to contribute feedback mechanism.
+* 2.2.9 Users shall display badges next to their usernames.
+* 2.2.10 Users shall be able to join any learning space.
+* 2.2.11 Users shall be notified about the activities about learning spaces.
+* 2.2.12 Users shall be able to create learning spaces.
+* 2.2.13 Users shall be able to share invitation link to others.
+
 
 ## 2.3 Learning Space
 
+* 2.3.1 Learning spaces shall allow both registered and unregistered users to view contents.
+* 2.3.2 Learning spaces shall allow users to ask questions.
+* 2.3.3 Learning spaces shall allow users to respond questions.
+* 2.3.4 Learning spaces shall allow users to share resources.
+* 2.3.5 Learning spaces shall allow users to create quizzes.
+* 2.3.6 Learning spaces shall allow users to form meetings.
+* 2.3.7 Learning spaces shall allow creator user to ignore the activity of specific user in the learning space and prevent displaying.
+* 2.3.8 Learning spaces shall be able to display rewards anonymously.
 
 ## 2.4 Feedback Mechanism
+
+* 2.4.1 Feedback mechanism shall process the rewards.
+* 2.4.2 Feedback mechanism shall assign badges to users due to the rewards and activities.
+* 2.4.3 Feedback mechanism shall detect ill-intentioned users and ignore them from learning spaces.
+* 2.4.4 Feedback mechanism shall update the badges of users twice in a week. 
 
 # 3. Non-Functional Requirements
 
