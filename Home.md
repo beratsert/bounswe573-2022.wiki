@@ -13,6 +13,7 @@ Researches and assignments will be shown here.
 |Mockup Screens|[Mockup Screens](https://github.com/beratsert/bounswe573-2022/wiki/Mock-up-Screens)|
 |Project Plan|[Project Plan](https://github.com/beratsert/bounswe573-2022/wiki/Project-Plan)|
 |Final Report|[Report](https://github.com/beratsert/bounswe573-2022/blob/main/deliverables/Project-Final-Deliverables-Report-ABERAT-SERT.pdf)|
+|Deployment URI|[Deployment URI](https://colearning-app-59a9r.ondigitalocean.app)|
 # Research and 1st Assignment
 
 ## Git as a version management system
