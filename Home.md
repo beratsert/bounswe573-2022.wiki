@@ -2,6 +2,17 @@
 
 Researches and assignments will be shown here.  
 
+#Term-project Deliverables
+
+|Deliverable | Link |
+|------------| ---------|
+|Issues|[Issues](https://github.com/beratsert/bounswe573-2022/issues)|
+|Requirement Elicitation : Questions|[Questions](https://github.com/beratsert/bounswe573-2022/wiki/Requirement-Elicitation-:-Questions)|
+|Requirement Specification|[Requirements](https://github.com/beratsert/bounswe573-2022/wiki/Requirements-Specification)|
+|UML Diagrams|[UML Diagrams](https://github.com/beratsert/bounswe573-2022/wiki/UML-Diagrams)|
+|Mockup Screens|[Mockup Screens](https://github.com/beratsert/bounswe573-2022/wiki/Mock-up-Screens)|
+|Project Plan|[Project Plan](https://github.com/beratsert/bounswe573-2022/wiki/Project-Plan)|
+|Final Report|[Report](https://github.com/beratsert/bounswe573-2022/blob/main/deliverables/Project-Final-Deliverables-Report-ABERAT-SERT.pdf)|
 # Research and 1st Assignment
 
 ## Git as a version management system
